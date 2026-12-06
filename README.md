@@ -83,6 +83,7 @@ AWESOME EMAILS ✉ ✨
 - [MySigMail Card](https://mysigmail.com/card/) - A free drag & drop builder helps you create email templates intuitively and very quickly.
 - [TestSubject](http://zurb.com/playground/testsubject) - Test How Your Email Subject Lines Appear On The Most Popular Mobile Devices.
 - [MailSpice analytics](https://mailspice.com) - Email analytics add-on for all email services that provides deep insights into all of your email campaigns (works with all ESPs).
+- [Email Delivery Status MCP](https://github.com/theluckystrike/email-delivery-status-mcp) - Free zero-key MCP server for checking live delivery and API status across Postmark, SendGrid, Mailgun, and Resend ([hosted](https://mcpstamp.com/free-servers/email-delivery-status-mcp/)).
 - [Alter.email](https://alter.email/) - A free tool to help you inline CSS, remove unused CSS, clean up your text, add extra attributes to tags, add URL tracking parameters, minify, and even prettify HTML email.
 - [Sensitive Subjects](https://sensitivesubjects.com/) - Never send an embarrassing subject line!
 - [Detergent](https://detergent.io) - A tool to prepare the text for pasting into HTML: removes invisible Unicode characters (like [ETX](https://www.fileformat.info/info/unicode/char/0003/index.htm) which can come from PSD files), encodes special characters (like turning £ into `&pound;`) and improves typography.
