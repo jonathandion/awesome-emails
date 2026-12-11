@@ -116,6 +116,7 @@ AWESOME EMAILS ✉ ✨
 - [Campaign Cleaner](https://campaigncleaner.com) - The Ultimate Tool for Optimized, High-Performance Email Campaigns.
 - [ForwardMX](https://forwardmx.net) - Premium email forwarding for your domain name.
 - [Heybounce](https://www.heybounce.io) - Email verification service that checks if an email exists and detects disposable emails.
+- [Mailglee](https://mailglee.com) - Email newsletters with a block editor in your brand, AI writing and double opt-in signup forms, billed only for the people subscribed today.
 
 ## Self-Hosted Services
 
