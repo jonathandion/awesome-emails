@@ -203,6 +203,7 @@ AWESOME EMAILS ✉ ✨
 - [Mail Tester](https://www.mail-tester.com/) - Test the spammyness of your emails.
 - [Mailsnag](https://mailsnag.com/) - Test email server for all of your SMTP needs - simulate delay and errors, preview and share emails, and more - all without sending emails to actual customers.
 - [Email Spam Tester](https://kickbox.com/email-spam-tester/) - Free tool to check to see if your email will end up in the spam folder.
+- [XYUtil SPF, DKIM & DMARC Email Checker](https://www.xyutil.com/spf-dmarc-checker/en/) - Free live DNS email authentication tester for SPF (RFC 7208 10-lookup counter), DKIM selectors, DMARC policies, and `.eml` / DMARC XML report inspection.
 
 ## Learning
 
