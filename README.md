@@ -97,6 +97,7 @@ AWESOME EMAILS ✉ ✨
 ## Services
 
 - [Resend](https://resend.com/) - Build, test, and send transactional emails at scale.
+- [Emailit](https://emailit.com/) - Transactional email API, multi-port TLS SMTP relay, inbound email, signed webhooks, campaigns, automations, DMARC monitoring, and hosted MCP server running in its own EU data center in Prague.
 - [EmailOctopus](https://emailoctopus.com) - Email marketing made easy.
 - [Mailchimp](https://mailchimp.com/) - MailChimp provides email marketing for more than 15 million people globally.
 - [Mailjet](https://mailjet.com/) - all-in-one Email Services Provider that allows businesses to send Marketing, Transaction Email and Email Automation.
