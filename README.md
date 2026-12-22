@@ -116,6 +116,7 @@ AWESOME EMAILS ✉ ✨
 - [Campaign Cleaner](https://campaigncleaner.com) - The Ultimate Tool for Optimized, High-Performance Email Campaigns.
 - [ForwardMX](https://forwardmx.net) - Premium email forwarding for your domain name.
 - [Heybounce](https://www.heybounce.io) - Email verification service that checks if an email exists and detects disposable emails.
+- [Autentify Verify](https://autentify.io/) - Email verification service that checks if a mailbox exists and flags catch-all and disposable addresses, with an HTTP API.
 
 ## Self-Hosted Services
 
