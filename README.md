@@ -93,6 +93,7 @@ AWESOME EMAILS ✉ ✨
 - [email-verifier](https://github.com/AfterShip/email-verifier) - A tool for email verification without sending any emails.
 - [DevMail](https://devmail.email/) - An email sandbox for software developers. Capture emails from your dev, staging, QA, or CI environment.
 - [Disposable Email Check API](https://open.kickbox.com/) - A free API for checking if an email address is disposable. No sign up required.
+- [Cold Email Spam-Trigger & Readability Grader](https://www.theoutboundindex.com/guides/cold-email-spam-checker) - Free 100% browser-side tool that highlights 120 spam-trigger phrases, checks Flesch-Kincaid grade, and catches unmerged template tags (with CC BY 4.0 JSON lexicon).
 
 ## Services
 
