@@ -103,6 +103,7 @@ AWESOME EMAILS ✉ ✨
 - [Mailscribe Mailmaker](https://mailscribe.com/page/mailmaker) - AI-powered email marketing platform that allows to design email with built-in components.
 - [Campaign monitor](https://www.campaignmonitor.com/) - Campaign Monitor makes it easy for you to create, send, and optimize your email marketing campaigns.
 - [Sendgrid](https://sendgrid.com/) - Delivering your transactional and marketing email through one reliable platform.
+- [SmartyTap](https://chargezen.com/developers/email-api) - Unlimited-contact transactional REST/SMTP email, marketing broadcasts, SMS, forms, and hosted MCP.
 - [Postal](https://github.com/atech/postal) - A fully featured open source mail delivery platform for incoming & outgoing e-mail.
 - [SparkPost](https://www.sparkpost.com/) - Your application’s emails: Delivered on time and to the inbox.
 - [Mautic](https://mautic.com/) - Mautic Marketing Automation. Build smarter campaigns – and build them faster – with marketing automation that’s quick to learn, simple to use, and easy to iterate.
@@ -187,6 +188,7 @@ AWESOME EMAILS ✉ ✨
 - [Mailchimp Research](http://mailchimp.com/resources/research/) - Mailchimp's researchers are constantly analyzing data to help you make the most of your email campaigns.
 - [Campaign Monitor 2015 Report](https://www.campaignmonitor.com/resources/guides/email-marketing-new-rules/) - 2015 Report: The new rules of email marketing.
 - [Campaign Monitor 2016 Report](https://www.campaignmonitor.com/company/annual-report/2016/) - 2016 Report: Campaign Monitor 2016 Year in Review.
+- [2026 Email Platform Contact-Tax Index](https://chargezen.com/benchmarks/email-platform-contact-tax-index) - Public pricing benchmark auditing 10 ESPs from 500 to 250,000 stored contacts at flat send volume.
 
 ## Testing
 
