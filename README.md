@@ -203,6 +203,7 @@ AWESOME EMAILS ✉ ✨
 - [Mail Tester](https://www.mail-tester.com/) - Test the spammyness of your emails.
 - [Mailsnag](https://mailsnag.com/) - Test email server for all of your SMTP needs - simulate delay and errors, preview and share emails, and more - all without sending emails to actual customers.
 - [Email Spam Tester](https://kickbox.com/email-spam-tester/) - Free tool to check to see if your email will end up in the spam folder.
+- [check.adbtd](https://check.adbtd.com) - Send a real email to a one-time address and get a score out of 10 for SPF, DKIM, DMARC and ARC, seven blocklists, reverse DNS, MTA-STS, headers and content, with a fix for each problem. Free, no signup.
 
 ## Learning
 
